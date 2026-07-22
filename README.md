@@ -87,6 +87,7 @@ Bootkits related repositories:
 - [fwhunt-scan](https://github.com/binarly-io/fwhunt-scan)
 - [FwHunt](https://github.com/binarly-io/fwhunt)
 - [qiling](https://github.com/qilingframework/qiling): Qiling has an EFI mode, which can partially emulate UEFI binary files.
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) : Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes, with proof of exploitation.
 - [efiSeek](https://github.com/DSecurity/efiSeek): A Ghidra plugin for UEFI binaries analyzing.
 - [efi_fuzz](https://github.com/Sentinel-One/efi_fuzz): A coverage-guided emulator-based NVRAM fuzzer for UEFI (based on qiling).
 - [efi_dxe_emulator](https://github.com/assafcarlsbad/efi_dxe_emulator): A simple emulator for UEFI DXE files.
