@@ -90,6 +90,7 @@ Bootkits related repositories:
 - [efiSeek](https://github.com/DSecurity/efiSeek): A Ghidra plugin for UEFI binaries analyzing.
 - [efi_fuzz](https://github.com/Sentinel-One/efi_fuzz): A coverage-guided emulator-based NVRAM fuzzer for UEFI (based on qiling).
 - [efi_dxe_emulator](https://github.com/assafcarlsbad/efi_dxe_emulator): A simple emulator for UEFI DXE files.
+- [Arctic Emu](https://github.com/giftednko/arctic-emu): An emulated UEFI firmware that runs EFI applications, loaders and bootkits, and lists what they did to the firmware and to other images.
 - [uefi-firmware-parser](https://github.com/theopolis/uefi-firmware-parser): Library for parsing UEFI firmware images.
 - [uefi-retool](https://github.com/yeggor/uefi_retool)
 - [BIOSUtiities](https://github.com/platomav/BIOSUtilities): A lot of scripts to parse and extract UEFI firmware images directly from exe files.
